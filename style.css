@@ -1,0 +1,39 @@
+body{
+background-image: url(/1545078882.jpg);
+background-repeat: no-repeat;
+background-size: 100%;
+margin: 0;
+}
+header{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    background-color: rgb(0, 0, 0,0.5);
+    color: white;
+}
+.card{
+    display: flex;
+    gap: 50px;
+    margin-left: 1300px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+main{
+    text-align: center;
+    color: white;
+}
+.box{
+    margin-top: 300px;
+}
+.greenbtn{
+    background-color: greenyellow;
+}
+button{
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    width: 160px;
+}
+
